@@ -6364,6 +6364,21 @@
       "sha256": "eaca955dac4613e24b90454c452ad3472e2aaf2cbccc037f6663a53c4d0b428b"
     }
   ],
+  "https://services.gradle.org/distributions/gradle-9.10.0-milestone-2-all.zip": [
+    {
+      "sha256": "33f85e99e3bb2bd4d20f1fa26ab67e17d7cce51b669ebdee1c38ee3996648a11"
+    }
+  ],
+  "https://services.gradle.org/distributions/gradle-9.10.0-milestone-2-bin.zip": [
+    {
+      "sha256": "09b8d0b93a05563cf80b2ae86dfe285c7b6ae7cfb0dd3db400ebba5c7f20f83d"
+    }
+  ],
+  "https://services.gradle.org/distributions/gradle-9.10.0-milestone-2-wrapper.jar": [
+    {
+      "sha256": "0a19f0b225cad18881192d30c147a04a2fd21749ab3ae0b6a92744a35b760f08"
+    }
+  ],
   "https://services.gradle.org/distributions/gradle-9.2.0-all.zip": [
     {
       "sha256": "16f2b95838c1ddcf7242b1c39e7bbbb43c842f1f1a1a0dc4959b6d4d68abcac3"
